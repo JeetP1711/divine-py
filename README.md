@@ -1,4 +1,8 @@
-# 🌿 Divine Tree Intelligence
+# Divine Tree Intelligence
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 
 **E-Commerce Analytics Dashboard** for Divine Tree — an Indian agriculture, gardening, and plant-care products business.
 
@@ -6,7 +10,7 @@ Built with Python, Streamlit, Pandas, Plotly, and OpenPyXL.
 
 ---
 
-## ✨ Features
+## Features
 
 | Feature | Description |
 |---------|-------------|
@@ -18,12 +22,11 @@ Built with Python, Streamlit, Pandas, Plotly, and OpenPyXL.
 | **Business Alerts** | Negative-profit, break-even margin, zero-cost, and high-refund alerts |
 | **Excel Export** | Multi-sheet .xlsx report generated in-memory |
 | **CSV Template** | Downloadable template for data preparation |
-| **Sample Data** | Built-in dataset so users can explore immediately |
 | **Indian Formatting** | ₹ currency with Indian comma grouping (e.g. ₹1,25,000.00) |
 
 ---
 
-## 🚀 Quick Start
+## Quick Start
 
 ### Prerequisites
 
@@ -33,8 +36,8 @@ Built with Python, Streamlit, Pandas, Plotly, and OpenPyXL.
 ### Installation
 
 ```bash
-# Clone the repository (or copy the folder to your machine)
-cd divine-tree
+git clone https://github.com/JeetP1711/divine-py.git
+cd divine-py
 
 # (Optional) Create a virtual environment
 python -m venv venv
@@ -53,14 +56,16 @@ streamlit run app.py
 
 Open your browser at **http://localhost:8501**.
 
-The app loads with sample data automatically — no upload required.
+Upload a CSV or Excel file in the sidebar to begin. The sidebar also has a CSV template with the required columns.
+
+> The sample dataset is not included in this repository, so the app shows a loading error until you upload a file. To have data load at startup, save your own file as `sample_data/sample_sales.csv`.
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
-divine-tree/
+divine-py/
 ├── app.py                     # Streamlit dashboard (UI)
 ├── requirements.txt           # Python dependencies
 ├── README.md                  # This file
@@ -75,14 +80,14 @@ divine-tree/
 │   ├── test_data_loader.py    # Upload and validation tests
 │   └── test_exporter.py       # Excel workbook tests
 ├── sample_data/
-│   └── sample_sales.csv       # 31-row sample dataset (fictional data)
+│   └── placeholder.txt        # Add your own sample_sales.csv here
 └── assets/
     └── .gitkeep
 ```
 
 ---
 
-## 📊 Required Data Schema
+## Required Data Schema
 
 Your uploaded CSV or Excel file must contain these columns (headers are normalized for case, spaces, and punctuation):
 
@@ -112,7 +117,7 @@ Your uploaded CSV or Excel file must contain these columns (headers are normaliz
 
 ---
 
-## 🧮 Core Formulas
+## Core Formulas
 
 ```
 Gross Sales           = units × selling_price
@@ -129,7 +134,7 @@ Aggregated margins use `total_profit / total_revenue`, not the average of indivi
 
 ---
 
-## 🧪 Running Tests
+## Running Tests
 
 ```bash
 python -m pytest -v
@@ -149,7 +154,7 @@ python -m pytest -v
 - Duplicate-row warnings, empty files, CSV and XLSX upload parsing
 - Workbook sheets, exported metric consistency, and number formats
 
-## 🛠️ Troubleshooting
+## Troubleshooting
 
 - **Missing columns:** Download the CSV template and ensure all 12 required headers are present.
 - **Invalid or blank values:** Correct the spreadsheet rows named in the error. Missing costs and other required values are never replaced with zero.
@@ -158,7 +163,7 @@ python -m pytest -v
 
 ---
 
-## 🔒 Privacy & Security
+## Privacy & Security
 
 - **No external data transmission** — all processing happens locally.
 - **In-memory processing** — uploaded files are not written to disk.
@@ -169,7 +174,7 @@ python -m pytest -v
 
 ---
 
-## ⚠️ Known Limitations
+## Known Limitations
 
 1. **Large files** may impact performance; uploads are limited to 50 MB and processed in-memory with pandas.
 2. **No marketplace-specific adapters** — the MVP requires the normalised schema.
@@ -179,7 +184,7 @@ python -m pytest -v
 
 ---
 
-## 🗺️ Future Roadmap (Not Yet Implemented)
+## Future Roadmap (Not Yet Implemented)
 
 - Amazon SP-API / Flipkart / Meesho report adapters
 - Website analytics integration
@@ -191,6 +196,10 @@ python -m pytest -v
 
 ---
 
-## 📜 License
+## Status
 
-Internal prototype — adapt and extend as needed for your business.
+Internal prototype.
+
+---
+
+Built by [Jeet Patel](https://github.com/JeetP1711)
